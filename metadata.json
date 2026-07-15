@@ -1,0 +1,6 @@
+{
+  "name": "Mão de Ferro - Riff Academy",
+  "description": "Página de vendas de alta conversão para o curso online de riffs de guitarra Mão de Ferro, ministrado por André Garcia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
